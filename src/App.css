@@ -1,0 +1,168 @@
+:root {
+  --bg: #C5E4E7;
+  --dark: #00494D;
+  --white: #ffffff;
+  --gray: gray;
+  --abc: #a9c3c6;
+  --light: #f3f8fb;
+  --primary: #26C2AE;
+  --error: #e17052;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: 'Space Mono', monospace;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+}
+
+.logo {
+  margin-bottom: 60px;
+  text-align: center;
+  letter-spacing: 10px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+.card {
+  width: 920px;
+  padding: 35px;
+  display: flex;
+  gap: 40px;
+  background: var(--white);
+  border-radius: 25px;
+}
+
+.left {
+  flex: 1;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.input-box {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.input-box span {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--abc);
+  font-weight: 700;
+}
+
+input {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px 0 40px;
+  border-radius: 6px;
+  border: 1.5px solid transparent;
+  background: var(--light);
+  text-align: right;
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--dark);
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.tip-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.tip-btn,
+.reset {
+  height: 48px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tip-btn {
+  background: var(--dark);
+  color: white;
+  font-size: 18px;
+}
+
+.tip-btn.active {
+  background: #9FE8DF;
+  color: var(--dark);
+}
+
+.custom {
+  background: var(--light);
+  color: var(--dark);
+  text-align: center;
+  padding-left: 0;
+}
+
+.right {
+  width: 410px;
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--dark);
+  border-radius: 20px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.title {
+  font-size: 14px;
+  color: #fff;
+}
+
+.sub {
+  font-size: 13px;
+  color: #7F9C9F;
+}
+
+.amount {
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.people {
+  border-color: var(--error);
+}
+
+.error {
+  font-size: 14px;
+  color: var(--error);
+}
+
+.reset {
+  background: #9FE8DF;
+  font-size: 16px;
+  color: var(--dark);
+}
